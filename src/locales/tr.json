@@ -1,0 +1,278 @@
+{
+  "navigation": {
+    "about": "Hakkımda",
+    "skills": "Yetenekler",
+    "projects": "Projeler",
+    "education": "Eğitim",
+    "experience": "Deneyim",
+    "certifications": "Sertifikalar",
+    "contact": "İletişim",
+    "downloadCV": "CV İndir"
+  },
+
+  "hero": {
+    "availability": "Fırsatlara açığım",
+    "hello": "Merhaba, ben",
+    "title": "Bilgisayar Mühendisi",
+    "introduction": "Yazılım geliştirme, bilgisayar sistemleri, ağlar ve bilgisayar mimarisi alanlarında modern dijital çözümler tasarlıyor ve geliştiriyorum.",
+    "programming": "Programlama",
+    "networks": "Bilgisayar Ağları",
+    "architecture": "Bilgisayar Mimarisi",
+    "webBackend": "Web & Backend",
+    "projects": "Projelerimi Gör",
+    "downloadCV": "CV İndir",
+    "currently": "Şu anda",
+    "building": "Geliştiriyor & öğreniyorum"
+  },
+
+  "about": {
+    "eyebrow": "Hakkımda",
+    "title": "Mühendislik sadece koddan ibaret değildir.",
+    "paragraphOne": "Bilgisayar Mühendisliği eğitimi alıyorum ve pratik teknoloji çözümleri geliştirmeye ve bilgisayar sistemlerinin farklı seviyelerde nasıl çalıştığını anlamaya büyük ilgi duyuyorum.",
+    "paragraphTwo": "Geçmişim programlama, web ve backend geliştirme, bilgisayar ağları, bilgisayar mimarisi, veritabanları, yapay zeka ve donanım odaklı projeleri kapsamaktadır.",
+    "paragraphThree": "Projeler geliştirerek ve teknik problemler çözerek öğrenmeyi seviyorum. Şu anda yapay zeka alanındaki bilgilerimi geliştiriyor ve pratik öğrenme ve projeler aracılığıyla temellerimi güçlendiriyorum.",
+    "learning": "Öğreniyorum",
+    "profileLabel": "Mühendislik Profili",
+    "profileTitle": "Teknolojiye yaklaşımım",
+
+    "areas": {
+      "programming": {
+        "title": "Programlama",
+        "description": "Programlama, algoritmalar, problem çözme ve yazılım geliştirme alanlarında güçlü temeller oluşturuyorum."
+      },
+      "networks": {
+        "title": "Bilgisayar Ağları",
+        "description": "Ağ iletişimi, protokoller, bağlantı ve modern bilgisayar ağı kavramlarını öğreniyorum."
+      },
+      "architecture": {
+        "title": "Bilgisayar Mimarisi",
+        "description": "İşlemcilerin, belleğin, donanım bileşenlerinin ve bilgisayar sistemlerinin birlikte nasıl çalıştığını inceliyorum."
+      },
+      "backend": {
+        "title": "Backend & Veritabanları",
+        "description": "API'ler, sunucu tarafı uygulamalar, veritabanı sistemleri ve veri odaklı çözümler geliştiriyorum."
+      },
+      "ai": {
+        "title": "Yapay Zeka",
+        "description": "Şu anda yapay zeka, makine öğrenmesi, yapay zeka entegrasyonu ve veri işleme konularında temel bilgilerimi geliştiriyorum."
+      },
+      "cybersecurity": {
+        "title": "Siber Güvenlik",
+        "description": "Şu anda sistem güvenliği, ağ güvenliği ve güvenli bilişim konularında temel bilgilerimi geliştiriyorum."
+      }
+    },
+
+    "highlights": {
+      "engineering": {
+        "title": "Mühendislik yaklaşımı",
+        "description": "Önce sistemi anlamaya, ardından pratik, güvenilir ve sürdürülebilir çözümler geliştirmeye çalışıyorum."
+      },
+      "systems": {
+        "title": "Sistem perspektifi",
+        "description": "Teknolojiyi bütün olarak anlamak için yazılım, ağlar, mimari, yapay zeka ve donanım bilgilerini birleştiriyorum."
+      },
+      "growth": {
+        "title": "Sürekli gelişim",
+        "description": "Pratik mühendislik projeleri geliştirirken teknik temellerimi sürekli güçlendiriyorum."
+      },
+      "security": {
+        "title": "Siber güvenlik öğrenimi",
+        "description": "Şu anda sistemler, ağlar ve güvenli bilişim uygulamalarına odaklanarak siber güvenlik bilgilerimi geliştiriyorum."
+      }
+    }
+  },
+
+  "skills": {
+    "eyebrow": "Yetenekler",
+    "title": "Teknik beceriler & mühendislik bilgisi.",
+    "description": "Kullandığım ve geliştirmeye devam ettiğim programlama, yazılım geliştirme, bilgisayar mühendisliği, yapay zeka, sistemler ve teknolojilerin birleşimi.",
+    "learning": "Öğreniyorum",
+
+    "categories": {
+      "programming": {
+        "title": "Programlama Dilleri",
+        "description": "Yazılım geliştirme, problem çözme ve teknik projelerde kullandığım programlama dilleri."
+      },
+      "web": {
+        "title": "Web & Backend",
+        "description": "Modern arayüzler, backend servisleri ve web uygulamaları geliştirmek için kullandığım teknolojiler."
+      },
+      "engineering": {
+        "title": "Bilgisayar Mühendisliği",
+        "description": "Bilgisayar sistemleri, donanım, iletişim ve sistem tasarımıyla ilgili temel mühendislik alanları."
+      },
+      "databases": {
+        "title": "Veritabanları & Geliştirme Araçları",
+        "description": "Veri yönetimi ve geliştirme sürecimi desteklemek için kullandığım teknolojiler ve araçlar."
+      },
+      "ai": {
+        "title": "Yapay Zeka",
+        "description": "Akıllı sistemler, makine öğrenmesi ve yapay zeka tabanlı uygulamalar konusundaki temellerimi geliştirmek için şu anda öğrenmekte olduğum bir alan."
+      },
+      "cybersecurity": {
+        "title": "Siber Güvenlik",
+        "description": "Güvenli bilgisayar sistemleri ve ağlar konusundaki bilgimi geliştirmek için şu anda çalıştığım alan."
+      }
+    },
+
+    "items": {
+      "computerNetworks": "Bilgisayar Ağları",
+      "computerArchitecture": "Bilgisayar Mimarisi",
+      "computerSystems": "Bilgisayar Sistemleri",
+      "hardwareSoftware": "Donanım & Yazılım Etkileşimi",
+      "sensorIntegration": "Sensör Entegrasyonu",
+      "pythonAI": "Yapay Zeka için Python",
+      "aiIntegration": "Yapay Zeka Entegrasyonu",
+      "dataProcessing": "Veri İşleme",
+      "speechProcessing": "Konuşma İşleme",
+      "machineLearning": "Makine Öğrenmesi Temelleri",
+      "securityFundamentals": "Güvenlik Temelleri",
+      "networkSecurity": "Ağ Güvenliği Kavramları",
+      "secureComputing": "Güvenli Bilişim Uygulamaları"
+    }
+  },
+
+  "projects": {
+    "eyebrow": "Projeler",
+    "title": "Gerçek problemleri çözmek için geliştirilen projeler.",
+    "description": "Programlama, bilgisayar mühendisliği, yapay zeka, backend geliştirme, gömülü sistemler ve problem çözme becerilerimi uyguladığım projelerden bir seçki.",
+    "viewCode": "Kodu Gör",
+    "liveDemo": "Canlı Demo",
+
+    "items": {
+      "cleancaption": {
+        "category": "Yapay Zeka & Video İşleme",
+        "description": "Yüklenen videoları otomatik olarak işleyen, konuşmayı metne dönüştüren, uygunsuz dili algılayan, sorunlu sesi bip ile sansürleyen ve indirilmeye hazır temizlenmiş bir video oluşturan video moderasyon uygulaması."
+      },
+      "smartGlove": {
+        "category": "Bilgisayar Mühendisliği, IoT & Yapay Zeka",
+        "description": "Flex sensörleri ve MPU6050 içeren akıllı eldiven, ESP32-S3, WebSocket iletişimi, Python backend ve yapay zeka tabanlı hareket tanıma sistemini birleştirerek işaret dili hareketlerini metin ve sese dönüştüren gerçek zamanlı sistem."
+      },
+      "workopia": {
+        "category": "PHP Full-Stack Web Uygulaması",
+        "description": "Özel bir uygulama yapısıyla PHP kullanılarak geliştirilen veritabanı tabanlı iş ilanı uygulaması. Kullanıcı kimlik doğrulama, session, routing, form doğrulama, ilan yönetimi, PDO veritabanı işlemleri ve CRUD özelliklerini içerir."
+      },
+      "cpuScheduler": {
+        "category": "C++ & İşletim Sistemleri",
+        "description": "CPU scheduling ve süreç yürütme kavramlarını simüle etmeye odaklanan bir C++ bilgisayar mühendisliği projesi. Algoritmik düşünme ve işletim sistemi prensiplerini uygular."
+      }
+    }
+  },
+
+  "education": {
+    "eyebrow": "Eğitim",
+    "title": "Akademik geçmiş.",
+    "degree": "Bilgisayar Mühendisliği Lisans Programı",
+    "institution": "Cyprus International University",
+    "location": "Lefkoşa, Kıbrıs",
+    "period": "Beklenen mezuniyet: 2027",
+    "academicFocus": "Akademik odak",
+    "description": "Şu anda Bilgisayar Mühendisliği lisans eğitimime devam ediyorum. Programlama, bilgisayar sistemleri, ağlar, bilgisayar mimarisi, veritabanları, yapay zeka, gömülü sistemler ve donanım-yazılım etkileşimi üzerine çalışıyorum.",
+
+    "coursework": {
+      "programming": "Bilgisayar Programlama",
+      "algorithms": "Veri Yapıları & Algoritmalar",
+      "networks": "Bilgisayar Ağları",
+      "architecture": "Bilgisayar Mimarisi",
+      "operatingSystems": "İşletim Sistemleri",
+      "databases": "Veritabanı Sistemleri",
+      "ai": "Yapay Zeka",
+      "embedded": "Gömülü Sistemler"
+    }
+  },
+
+  "experience": {
+    "eyebrow": "Deneyim",
+    "title": "Pratik mühendislik deneyimi.",
+    "description": "Bilgilerimi gerçek geliştirme ve mühendislik problemlerine uyguladığım projeler ve teknik deneyimler.",
+    "contributions": "Temel katkılar",
+    "technologies": "Teknolojiler",
+
+    "cleancaption": {
+      "role": "Yapay Zeka & Backend Geliştirme — CleanCaption",
+      "type": "Staj Projesi",
+      "description": "Yüklenen videolar için otomatik altyazı oluşturan ve uygunsuz dili sansürleyen akıllı bir video işleme uygulamasının geliştirilmesine katkıda bulundum.",
+
+      "responsibilities": {
+        "one": "Konuşma transkripsiyonunu video işleme sürecine entegre ettim.",
+        "two": "Uygunsuz kelime tespiti ve altyazı sansürünü uyguladım.",
+        "three": "Video ve ses işleme için FFmpeg kullandım.",
+        "four": "FastAPI ve Python ile backend işlevleri geliştirdim ve entegre ettim.",
+        "five": "Frontend video işleme akışını backend API endpoint'lerine bağladım.",
+        "six": "Video yüklemeden son indirilebilir çıktıya kadar tüm süreci test edip geliştirdim."
+      }
+    },
+
+    "smartGlove": {
+      "role": "Smart Glove Sign Language Translator",
+      "type": "Bilgisayar Mühendisliği Bitirme Projesi",
+      "description": "Sensör verileri, gömülü donanım, gerçek zamanlı iletişim ve yapay zeka işlemesi kullanarak işaret dili hareketlerini tanımak ve çevirmek için geliştirilen akıllı eldiven sistemine katkıda bulundum.",
+
+      "responsibilities": {
+        "one": "Gerçek zamanlı sensör verisi toplamak için ESP32-S3 ile çalıştım.",
+        "two": "Beş flex sensörü ve MPU6050 hareket sensörünü entegre ettim.",
+        "three": "Sensör verilerinin filtreleme, normalizasyon ve hazırlama işlemlerini yaptım.",
+        "four": "Model eğitimi ve değerlendirmesi için yapılandırılmış ve etiketlenmiş veriler hazırladım.",
+        "five": "ESP32-S3 ile Python backend arasında WebSocket iletişimini uyguladım.",
+        "six": "Gömülü donanım, backend ve web uygulaması arasındaki entegrasyona katkıda bulundum.",
+        "seven": "Donanım, yapay zeka, backend ve frontend alanlarında multidisipliner bir ekiple çalıştım."
+      }
+    }
+  },
+
+  "certifications": {
+    "eyebrow": "Sertifikalar",
+    "title": "Sertifikalar & sürekli öğrenme.",
+    "description": "Bilgisayar Mühendisliği alanındaki sürekli gelişimimi destekleyen sertifikalar ve yapılandırılmış eğitimlerden bir seçki.",
+    "viewAll": "Tüm sertifikaları gör",
+    "all": "Tüm Sertifikalar",
+    "count": "{{count}} sertifika ve kurs",
+    "preview": "Sertifika önizlemesi",
+    "viewCertificate": "Sertifikayı Gör",
+    "completed": "Tamamlandı",
+    "inProgress": "Devam Ediyor",
+    "close": "Sertifikaları kapat",
+
+    "categories": {
+      "computerEngineering": "Bilgisayar Mühendisliği",
+      "programming": "Programlama",
+      "webDevelopment": "Web Geliştirme",
+      "ai": "Yapay Zeka",
+      "cybersecurity": "Siber Güvenlik"
+    }
+  },
+
+  "contact": {
+    "eyebrow": "İletişim",
+    "title": "İletişime geçelim.",
+    "description": "Bir fırsatınız, projeniz, teknik iş birliği teklifiniz varsa veya sadece iletişim kurmak istiyorsanız benimle iletişime geçebilirsiniz.",
+    "email": "E-posta",
+    "github": "GitHub",
+    "linkedin": "LinkedIn",
+    "connectLinkedin": "Benimle bağlantı kur",
+    "availabilityTitle": "Fırsatlara açığım",
+    "availability": "Stajlara, iş birliklerine, mezuniyet sonrası fırsatlara ve mühendislik projelerine açığım.",
+    "formTitle": "Bana mesaj gönder",
+    "formDescription": "Formu doldurduğunuzda e-posta uygulamanız hazırlanmış mesaj ile açılacaktır.",
+    "name": "İsim",
+    "namePlaceholder": "Adınız",
+    "emailPlaceholder": "email@adresiniz.com",
+    "message": "Mesaj",
+    "messagePlaceholder": "Projeniz veya fırsatınız hakkında bilgi verin...",
+    "send": "Mesaj Gönder",
+    "emailSubject": "{{name}} tarafından portfolio iletişimi"
+  },
+
+  "footer": {
+    "description": "Programlama, web geliştirme, bilgisayar sistemleri, ağlar, yapay zeka ve bilgisayar mühendisliği alanlarında pratik teknoloji çözümleri geliştiriyorum.",
+    "navigation": "Navigasyon",
+    "contact": "İletişim",
+    "contactText": "Birlikte çalışmak veya bir fırsatı görüşmek ister misiniz?",
+    "rights": "Tüm hakları saklıdır.",
+    "backToTop": "Yukarı dön"
+  },
+
+  "common": {
+    "language": "Dil"
+  }
+}

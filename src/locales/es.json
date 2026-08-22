@@ -1,0 +1,278 @@
+{
+  "navigation": {
+    "about": "Sobre mí",
+    "skills": "Habilidades",
+    "projects": "Proyectos",
+    "education": "Educación",
+    "experience": "Experiencia",
+    "certifications": "Certificaciones",
+    "contact": "Contacto",
+    "downloadCV": "Descargar CV"
+  },
+
+  "hero": {
+    "availability": "Abierto a oportunidades",
+    "hello": "Hola, soy",
+    "title": "Ingeniero Informático",
+    "introduction": "Diseño y desarrollo soluciones digitales modernas en desarrollo de software, sistemas informáticos, redes y arquitectura de computadores.",
+    "programming": "Programación",
+    "networks": "Redes Informáticas",
+    "architecture": "Arquitectura de Computadores",
+    "webBackend": "Web & Backend",
+    "projects": "Ver mis proyectos",
+    "downloadCV": "Descargar CV",
+    "currently": "Actualmente",
+    "building": "Desarrollando & aprendiendo"
+  },
+
+  "about": {
+    "eyebrow": "Sobre mí",
+    "title": "La ingeniería va más allá del código.",
+    "paragraphOne": "Estudio Ingeniería Informática y tengo un gran interés en crear soluciones tecnológicas prácticas y comprender cómo funcionan los sistemas informáticos en diferentes niveles.",
+    "paragraphTwo": "Mi formación combina programación, desarrollo web y backend, redes informáticas, arquitectura de computadores, bases de datos, inteligencia artificial y proyectos orientados al hardware.",
+    "paragraphThree": "Me gusta aprender construyendo proyectos y resolviendo desafíos técnicos. Actualmente estoy desarrollando mis conocimientos en inteligencia artificial y fortaleciendo mis fundamentos mediante aprendizaje práctico y proyectos.",
+    "learning": "Aprendiendo",
+    "profileLabel": "Perfil de ingeniería",
+    "profileTitle": "Cómo abordo la tecnología",
+
+    "areas": {
+      "programming": {
+        "title": "Programación",
+        "description": "Desarrollo de bases sólidas en programación, algoritmos, resolución de problemas y desarrollo de software."
+      },
+      "networks": {
+        "title": "Redes Informáticas",
+        "description": "Comprensión de comunicación de redes, protocolos, conectividad y conceptos modernos de redes."
+      },
+      "architecture": {
+        "title": "Arquitectura de Computadores",
+        "description": "Comprensión de cómo trabajan juntos los procesadores, la memoria, el hardware y los sistemas informáticos."
+      },
+      "backend": {
+        "title": "Backend & Bases de Datos",
+        "description": "Desarrollo de APIs, aplicaciones del lado del servidor, bases de datos y soluciones basadas en datos."
+      },
+      "ai": {
+        "title": "Inteligencia Artificial",
+        "description": "Actualmente estoy desarrollando mis fundamentos en inteligencia artificial, machine learning, integración de IA y procesamiento de datos."
+      },
+      "cybersecurity": {
+        "title": "Ciberseguridad",
+        "description": "Actualmente estoy desarrollando mis fundamentos en seguridad de sistemas, redes y computación segura."
+      }
+    },
+
+    "highlights": {
+      "engineering": {
+        "title": "Mentalidad de ingeniería",
+        "description": "Primero comprendo el sistema y después diseño soluciones prácticas, fiables y mantenibles."
+      },
+      "systems": {
+        "title": "Perspectiva de sistemas",
+        "description": "Combino software, redes, arquitectura, inteligencia artificial y hardware para comprender la tecnología como un sistema completo."
+      },
+      "growth": {
+        "title": "Crecimiento continuo",
+        "description": "Refuerzo continuamente mis fundamentos técnicos mientras desarrollo proyectos prácticos de ingeniería."
+      },
+      "security": {
+        "title": "Aprendizaje de ciberseguridad",
+        "description": "Actualmente desarrollo mis conocimientos de ciberseguridad con interés en sistemas, redes y prácticas seguras."
+      }
+    }
+  },
+
+  "skills": {
+    "eyebrow": "Habilidades",
+    "title": "Habilidades técnicas & conocimientos de ingeniería.",
+    "description": "Una combinación de programación, desarrollo, ingeniería informática, inteligencia artificial, sistemas y tecnologías que utilizo y continúo desarrollando.",
+    "learning": "Aprendiendo",
+
+    "categories": {
+      "programming": {
+        "title": "Lenguajes de programación",
+        "description": "Lenguajes que utilizo para desarrollo, resolución de problemas y proyectos técnicos."
+      },
+      "web": {
+        "title": "Web & Backend",
+        "description": "Tecnologías para desarrollar interfaces modernas, servicios backend y aplicaciones web."
+      },
+      "engineering": {
+        "title": "Ingeniería Informática",
+        "description": "Áreas relacionadas con sistemas informáticos, hardware, comunicación y diseño de sistemas."
+      },
+      "databases": {
+        "title": "Bases de Datos & Herramientas",
+        "description": "Tecnologías y herramientas utilizadas para gestionar datos y apoyar mi flujo de desarrollo."
+      },
+    "ai": {
+      "title": "Inteligencia Artificial",
+      "description": "Un área que estoy aprendiendo actualmente para desarrollar mis fundamentos en sistemas inteligentes, machine learning y aplicaciones basadas en IA."
+    },
+      "cybersecurity": {
+        "title": "Ciberseguridad",
+        "description": "Un área que estoy aprendiendo actualmente para mejorar mi comprensión de sistemas y redes seguras."
+      }
+    },
+
+    "items": {
+      "computerNetworks": "Redes Informáticas",
+      "computerArchitecture": "Arquitectura de Computadores",
+      "computerSystems": "Sistemas Informáticos",
+      "hardwareSoftware": "Interacción Hardware & Software",
+      "sensorIntegration": "Integración de Sensores",
+      "pythonAI": "Python para IA",
+      "aiIntegration": "Integración de IA",
+      "dataProcessing": "Procesamiento de Datos",
+      "speechProcessing": "Procesamiento del Habla",
+      "machineLearning": "Fundamentos de Machine Learning",
+      "securityFundamentals": "Fundamentos de Seguridad",
+      "networkSecurity": "Conceptos de Seguridad de Redes",
+      "secureComputing": "Prácticas de Computación Segura"
+    }
+  },
+
+  "projects": {
+    "eyebrow": "Proyectos",
+    "title": "Proyectos creados para resolver problemas reales.",
+    "description": "Una selección de proyectos donde aplico programación, ingeniería informática, inteligencia artificial, desarrollo backend, sistemas embebidos y resolución de problemas.",
+    "viewCode": "Ver código",
+    "liveDemo": "Demo en vivo",
+
+    "items": {
+      "cleancaption": {
+        "category": "IA & Procesamiento de Video",
+        "description": "Una aplicación de moderación de video que procesa automáticamente videos subidos, transcribe el habla, detecta lenguaje ofensivo, censura audio inapropiado mediante un pitido y genera un video limpio listo para descargar."
+      },
+      "smartGlove": {
+        "category": "Ingeniería Informática, IoT & IA",
+        "description": "Un sistema de reconocimiento de lengua de signos en tiempo real que combina un guante inteligente con sensores flexibles y MPU6050, un ESP32-S3, comunicación WebSocket, backend Python y reconocimiento de gestos basado en IA."
+      },
+      "workopia": {
+        "category": "Aplicación Web Full-Stack PHP",
+        "description": "Una aplicación de ofertas de empleo basada en base de datos desarrollada con PHP y una estructura personalizada. Incluye autenticación, sesiones, routing, validación de formularios, gestión de ofertas, operaciones PDO y funcionalidades CRUD."
+      },
+      "cpuScheduler": {
+        "category": "C++ & Sistemas Operativos",
+        "description": "Un proyecto de ingeniería informática en C++ centrado en la simulación de conceptos de planificación de CPU y ejecución de procesos, aplicando algoritmos y principios de sistemas operativos."
+      }
+    }
+  },
+
+  "education": {
+    "eyebrow": "Educación",
+    "title": "Formación académica.",
+    "degree": "Licenciatura en Ingeniería Informática",
+    "institution": "Cyprus International University",
+    "location": "Nicosia, Chipre",
+    "period": "Graduación prevista: 2027",
+    "academicFocus": "Enfoque académico",
+    "description": "Actualmente curso una licenciatura en Ingeniería Informática con enfoque en programación, sistemas informáticos, redes, arquitectura de computadores, bases de datos, inteligencia artificial, sistemas embebidos e interacción entre hardware y software.",
+
+    "coursework": {
+      "programming": "Programación Informática",
+      "algorithms": "Estructuras de Datos & Algoritmos",
+      "networks": "Redes Informáticas",
+      "architecture": "Arquitectura de Computadores",
+      "operatingSystems": "Sistemas Operativos",
+      "databases": "Sistemas de Bases de Datos",
+      "ai": "Inteligencia Artificial",
+      "embedded": "Sistemas Embebidos"
+    }
+  },
+
+  "experience": {
+    "eyebrow": "Experiencia",
+    "title": "Experiencia práctica en ingeniería.",
+    "description": "Proyectos y experiencias técnicas donde he aplicado mis conocimientos a desafíos reales de desarrollo e ingeniería.",
+    "contributions": "Contribuciones principales",
+    "technologies": "Tecnologías",
+
+    "cleancaption": {
+      "role": "Desarrollo de IA & Backend — CleanCaption",
+      "type": "Proyecto de prácticas",
+      "description": "Participación en el desarrollo de una aplicación inteligente de procesamiento de video diseñada para generar subtítulos automáticamente y censurar lenguaje inapropiado.",
+
+      "responsibilities": {
+        "one": "Integración de transcripción de voz en el flujo de procesamiento de video.",
+        "two": "Implementación de detección de palabras ofensivas y censura de subtítulos.",
+        "three": "Uso de FFmpeg para procesamiento de video y audio.",
+        "four": "Desarrollo e integración de funcionalidades backend con FastAPI y Python.",
+        "five": "Conexión del flujo frontend con endpoints API del backend.",
+        "six": "Pruebas y mejora del proceso completo desde la subida hasta el video final."
+      }
+    },
+
+    "smartGlove": {
+      "role": "Smart Glove Sign Language Translator",
+      "type": "Proyecto Final de Ingeniería Informática",
+      "description": "Contribución al desarrollo de un guante inteligente diseñado para reconocer y traducir gestos de lengua de signos mediante sensores, hardware embebido, comunicación en tiempo real y procesamiento basado en IA.",
+
+      "responsibilities": {
+        "one": "Uso del ESP32-S3 para adquisición de datos de sensores en tiempo real.",
+        "two": "Integración de cinco sensores flexibles y un sensor MPU6050.",
+        "three": "Filtrado, normalización y preparación de los datos de sensores.",
+        "four": "Preparación de datos estructurados y etiquetados para entrenamiento y evaluación.",
+        "five": "Implementación de comunicación WebSocket entre ESP32-S3 y backend Python.",
+        "six": "Contribución a la integración entre hardware, backend y aplicación web.",
+        "seven": "Colaboración con un equipo multidisciplinario de hardware, IA, backend y frontend."
+      }
+    }
+  },
+
+  "certifications": {
+    "eyebrow": "Certificaciones",
+    "title": "Certificaciones & aprendizaje continuo.",
+    "description": "Una selección de certificaciones y formación estructurada que apoya mi desarrollo continuo como ingeniero informático.",
+    "viewAll": "Ver todos los certificados",
+    "all": "Todas las certificaciones",
+    "count": "{{count}} certificaciones y cursos",
+    "preview": "Vista previa del certificado",
+    "viewCertificate": "Ver certificado",
+    "completed": "Completado",
+    "inProgress": "En progreso",
+    "close": "Cerrar certificaciones",
+
+    "categories": {
+      "computerEngineering": "Ingeniería Informática",
+      "programming": "Programación",
+      "webDevelopment": "Desarrollo Web",
+      "ai": "Inteligencia Artificial",
+      "cybersecurity": "Ciberseguridad"
+    }
+  },
+
+  "contact": {
+    "eyebrow": "Contacto",
+    "title": "Conectemos.",
+    "description": "Si tienes una oportunidad, un proyecto, una colaboración técnica o simplemente quieres conectar, no dudes en contactarme.",
+    "email": "Correo electrónico",
+    "github": "GitHub",
+    "linkedin": "LinkedIn",
+    "connectLinkedin": "Conecta conmigo",
+    "availabilityTitle": "Abierto a oportunidades",
+    "availability": "Abierto a prácticas, colaboraciones, oportunidades profesionales y proyectos de ingeniería.",
+    "formTitle": "Envíame un mensaje",
+    "formDescription": "Completa el formulario y tu aplicación de correo se abrirá con el mensaje preparado.",
+    "name": "Nombre",
+    "namePlaceholder": "Tu nombre",
+    "emailPlaceholder": "tu@email.com",
+    "message": "Mensaje",
+    "messagePlaceholder": "Cuéntame sobre tu proyecto u oportunidad...",
+    "send": "Enviar mensaje",
+    "emailSubject": "Contacto del portfolio de {{name}}"
+  },
+
+  "footer": {
+    "description": "Desarrollo soluciones tecnológicas prácticas en programación, desarrollo web, sistemas informáticos, redes, inteligencia artificial e ingeniería informática.",
+    "navigation": "Navegación",
+    "contact": "Contacto",
+    "contactText": "¿Interesado en trabajar juntos o hablar sobre una oportunidad?",
+    "rights": "Todos los derechos reservados.",
+    "backToTop": "Volver arriba"
+  },
+
+  "common": {
+    "language": "Idioma"
+  }
+}

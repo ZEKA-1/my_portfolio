@@ -1,0 +1,278 @@
+{
+  "navigation": {
+    "about": "Sobre mim",
+    "skills": "Competências",
+    "projects": "Projetos",
+    "education": "Educação",
+    "experience": "Experiência",
+    "certifications": "Certificações",
+    "contact": "Contato",
+    "downloadCV": "Baixar CV"
+  },
+
+  "hero": {
+    "availability": "Aberto a oportunidades",
+    "hello": "Olá, eu sou",
+    "title": "Engenheiro de Computação",
+    "introduction": "Projeto e desenvolvo soluções digitais modernas nas áreas de desenvolvimento, sistemas computacionais, redes e arquitetura de computadores.",
+    "programming": "Programação",
+    "networks": "Redes de Computadores",
+    "architecture": "Arquitetura de Computadores",
+    "webBackend": "Web & Backend",
+    "projects": "Ver meus projetos",
+    "downloadCV": "Baixar CV",
+    "currently": "Atualmente",
+    "building": "Desenvolvendo & aprendendo"
+  },
+
+  "about": {
+    "eyebrow": "Sobre mim",
+    "title": "Engenharia vai além de apenas código.",
+    "paragraphOne": "Estudo Engenharia de Computação e tenho grande interesse em desenvolver soluções tecnológicas práticas e compreender como os sistemas computacionais funcionam em diferentes níveis.",
+    "paragraphTwo": "Minha formação combina programação, desenvolvimento web e backend, redes de computadores, arquitetura de computadores, bancos de dados, inteligência artificial e projetos orientados a hardware.",
+    "paragraphThree": "Gosto de aprender construindo projetos e resolvendo desafios técnicos. Atualmente estou desenvolvendo meus conhecimentos em inteligência artificial e fortalecendo minhas bases por meio de aprendizado prático e projetos.",
+    "learning": "Aprendendo",
+    "profileLabel": "Perfil de engenharia",
+    "profileTitle": "Como abordo a tecnologia",
+
+    "areas": {
+      "programming": {
+        "title": "Programação",
+        "description": "Desenvolvimento de bases sólidas em programação, algoritmos, resolução de problemas e desenvolvimento de software."
+      },
+      "networks": {
+        "title": "Redes de Computadores",
+        "description": "Compreensão de comunicação de redes, protocolos, conectividade e conceitos modernos de redes."
+      },
+      "architecture": {
+        "title": "Arquitetura de Computadores",
+        "description": "Compreensão de como processadores, memória, hardware e sistemas computacionais trabalham juntos."
+      },
+      "backend": {
+        "title": "Backend & Bancos de Dados",
+        "description": "Desenvolvimento de APIs, aplicações de servidor, sistemas de bancos de dados e soluções orientadas a dados."
+      },
+    "ai": {
+      "title": "Inteligência Artificial",
+      "description": "Atualmente estou desenvolvendo minhas bases em inteligência artificial, machine learning, integração de IA e processamento de dados."
+    },
+      "cybersecurity": {
+        "title": "Cibersegurança",
+        "description": "Atualmente desenvolvendo meus fundamentos em segurança de sistemas, redes e computação segura."
+      }
+    },
+
+    "highlights": {
+      "engineering": {
+        "title": "Mentalidade de engenharia",
+        "description": "Primeiro procuro compreender o sistema e depois desenvolver soluções práticas, confiáveis e sustentáveis."
+      },
+      "systems": {
+        "title": "Perspectiva de sistemas",
+        "description": "Combino software, redes, arquitetura, inteligência artificial e hardware para compreender a tecnologia como um sistema completo."
+      },
+      "growth": {
+        "title": "Crescimento contínuo",
+        "description": "Fortaleço continuamente minhas bases técnicas enquanto desenvolvo projetos práticos de engenharia."
+      },
+      "security": {
+        "title": "Aprendizado em cibersegurança",
+        "description": "Atualmente desenvolvo meus conhecimentos em cibersegurança com foco em sistemas, redes e práticas seguras."
+      }
+    }
+  },
+
+  "skills": {
+    "eyebrow": "Competências",
+    "title": "Competências técnicas & conhecimentos de engenharia.",
+    "description": "Uma combinação de programação, desenvolvimento, engenharia de computação, inteligência artificial, sistemas e tecnologias que utilizo e continuo desenvolvendo.",
+    "learning": "Aprendendo",
+
+    "categories": {
+      "programming": {
+        "title": "Linguagens de Programação",
+        "description": "Linguagens que utilizo para desenvolvimento, resolução de problemas e projetos técnicos."
+      },
+      "web": {
+        "title": "Web & Backend",
+        "description": "Tecnologias usadas para desenvolver interfaces modernas, serviços backend e aplicações web."
+      },
+      "engineering": {
+        "title": "Engenharia de Computação",
+        "description": "Áreas relacionadas a sistemas computacionais, hardware, comunicação e projeto de sistemas."
+      },
+      "databases": {
+        "title": "Bancos de Dados & Ferramentas",
+        "description": "Tecnologias e ferramentas para gerenciar dados e apoiar meu fluxo de desenvolvimento."
+      },
+     "ai": {
+      "title": "Inteligência Artificial",
+      "description": "Uma área que estou estudando atualmente para desenvolver minhas bases em sistemas inteligentes, machine learning e aplicações baseadas em IA."
+    },
+      "cybersecurity": {
+        "title": "Cibersegurança",
+        "description": "Uma área que estou estudando atualmente para fortalecer meu conhecimento de sistemas e redes seguras."
+      }
+    },
+
+    "items": {
+      "computerNetworks": "Redes de Computadores",
+      "computerArchitecture": "Arquitetura de Computadores",
+      "computerSystems": "Sistemas Computacionais",
+      "hardwareSoftware": "Interação Hardware & Software",
+      "sensorIntegration": "Integração de Sensores",
+      "pythonAI": "Python para IA",
+      "aiIntegration": "Integração de IA",
+      "dataProcessing": "Processamento de Dados",
+      "speechProcessing": "Processamento de Fala",
+      "machineLearning": "Fundamentos de Machine Learning",
+      "securityFundamentals": "Fundamentos de Segurança",
+      "networkSecurity": "Conceitos de Segurança de Redes",
+      "secureComputing": "Práticas de Computação Segura"
+    }
+  },
+
+  "projects": {
+    "eyebrow": "Projetos",
+    "title": "Projetos criados para resolver problemas reais.",
+    "description": "Uma seleção de projetos onde aplico programação, engenharia de computação, inteligência artificial, desenvolvimento backend, sistemas embarcados e resolução de problemas.",
+    "viewCode": "Ver código",
+    "liveDemo": "Demo ao vivo",
+
+    "items": {
+      "cleancaption": {
+        "category": "IA & Processamento de Vídeo",
+        "description": "Uma aplicação de moderação de vídeo que processa automaticamente vídeos enviados, transcreve fala, detecta linguagem ofensiva, censura áudio inadequado com um sinal sonoro e gera um vídeo limpo pronto para download."
+      },
+      "smartGlove": {
+        "category": "Engenharia de Computação, IoT & IA",
+        "description": "Um sistema de reconhecimento de língua de sinais em tempo real que combina uma luva inteligente com sensores flexíveis e MPU6050, ESP32-S3, comunicação WebSocket, backend Python e reconhecimento de gestos baseado em IA."
+      },
+      "workopia": {
+        "category": "Aplicação Web Full-Stack PHP",
+        "description": "Uma aplicação de vagas de emprego baseada em banco de dados desenvolvida em PHP com uma estrutura personalizada. Inclui autenticação, sessões, roteamento, validação de formulários, gerenciamento de vagas, operações PDO e funcionalidades CRUD."
+      },
+      "cpuScheduler": {
+        "category": "C++ & Sistemas Operacionais",
+        "description": "Um projeto de engenharia de computação em C++ focado na simulação de conceitos de escalonamento de CPU e execução de processos, aplicando algoritmos e princípios de sistemas operacionais."
+      }
+    }
+  },
+
+  "education": {
+    "eyebrow": "Educação",
+    "title": "Formação acadêmica.",
+    "degree": "Bacharelado em Engenharia de Computação",
+    "institution": "Cyprus International University",
+    "location": "Nicósia, Chipre",
+    "period": "Conclusão prevista: 2027",
+    "academicFocus": "Foco acadêmico",
+    "description": "Atualmente curso Engenharia de Computação, com foco acadêmico em programação, sistemas computacionais, redes, arquitetura de computadores, bancos de dados, inteligência artificial, sistemas embarcados e interação entre hardware e software.",
+
+    "coursework": {
+      "programming": "Programação de Computadores",
+      "algorithms": "Estruturas de Dados & Algoritmos",
+      "networks": "Redes de Computadores",
+      "architecture": "Arquitetura de Computadores",
+      "operatingSystems": "Sistemas Operacionais",
+      "databases": "Sistemas de Bancos de Dados",
+      "ai": "Inteligência Artificial",
+      "embedded": "Sistemas Embarcados"
+    }
+  },
+
+  "experience": {
+    "eyebrow": "Experiência",
+    "title": "Experiência prática em engenharia.",
+    "description": "Projetos e experiências técnicas onde apliquei meus conhecimentos a desafios reais de desenvolvimento e engenharia.",
+    "contributions": "Principais contribuições",
+    "technologies": "Tecnologias",
+
+    "cleancaption": {
+      "role": "Desenvolvimento de IA & Backend — CleanCaption",
+      "type": "Projeto de estágio",
+      "description": "Trabalho no desenvolvimento de uma aplicação inteligente de processamento de vídeo destinada a gerar legendas automaticamente e censurar linguagem inadequada.",
+
+      "responsibilities": {
+        "one": "Integração da transcrição de fala no fluxo de processamento de vídeo.",
+        "two": "Implementação da detecção de palavras ofensivas e censura de legendas.",
+        "three": "Uso de FFmpeg para processamento de vídeo e áudio.",
+        "four": "Desenvolvimento e integração de funcionalidades backend com FastAPI e Python.",
+        "five": "Conexão do fluxo frontend com endpoints da API backend.",
+        "six": "Testes e melhorias do fluxo completo desde o upload até o vídeo final."
+      }
+    },
+
+    "smartGlove": {
+      "role": "Smart Glove Sign Language Translator",
+      "type": "Projeto Final de Engenharia de Computação",
+      "description": "Contribuição ao desenvolvimento de uma luva inteligente para reconhecer e traduzir gestos de língua de sinais usando sensores, hardware embarcado, comunicação em tempo real e processamento baseado em IA.",
+
+      "responsibilities": {
+        "one": "Uso do ESP32-S3 para aquisição de dados de sensores em tempo real.",
+        "two": "Integração de cinco sensores flexíveis e um sensor MPU6050.",
+        "three": "Filtragem, normalização e preparação dos dados dos sensores.",
+        "four": "Preparação de dados estruturados e rotulados para treinamento e avaliação.",
+        "five": "Implementação da comunicação WebSocket entre ESP32-S3 e backend Python.",
+        "six": "Contribuição para integração entre hardware, backend e aplicação web.",
+        "seven": "Colaboração com uma equipe multidisciplinar de hardware, IA, backend e frontend."
+      }
+    }
+  },
+
+  "certifications": {
+    "eyebrow": "Certificações",
+    "title": "Certificações & aprendizado contínuo.",
+    "description": "Uma seleção de certificações e treinamentos estruturados que apoiam meu desenvolvimento contínuo em Engenharia de Computação.",
+    "viewAll": "Ver todos os certificados",
+    "all": "Todas as certificações",
+    "count": "{{count}} certificações e cursos",
+    "preview": "Prévia do certificado",
+    "viewCertificate": "Ver certificado",
+    "completed": "Concluído",
+    "inProgress": "Em andamento",
+    "close": "Fechar certificações",
+
+    "categories": {
+      "computerEngineering": "Engenharia de Computação",
+      "programming": "Programação",
+      "webDevelopment": "Desenvolvimento Web",
+      "ai": "Inteligência Artificial",
+      "cybersecurity": "Cibersegurança"
+    }
+  },
+
+  "contact": {
+    "eyebrow": "Contato",
+    "title": "Vamos nos conectar.",
+    "description": "Se você tem uma oportunidade, projeto, colaboração técnica ou simplesmente deseja conversar, sinta-se à vontade para entrar em contato.",
+    "email": "Email",
+    "github": "GitHub",
+    "linkedin": "LinkedIn",
+    "connectLinkedin": "Conecte-se comigo",
+    "availabilityTitle": "Aberto a oportunidades",
+    "availability": "Aberto a estágios, colaborações, oportunidades profissionais e projetos de engenharia.",
+    "formTitle": "Envie-me uma mensagem",
+    "formDescription": "Preencha o formulário e seu aplicativo de email abrirá com a mensagem preparada.",
+    "name": "Nome",
+    "namePlaceholder": "Seu nome",
+    "emailPlaceholder": "seu@email.com",
+    "message": "Mensagem",
+    "messagePlaceholder": "Conte-me sobre seu projeto ou oportunidade...",
+    "send": "Enviar mensagem",
+    "emailSubject": "Contato do portfólio de {{name}}"
+  },
+
+  "footer": {
+    "description": "Desenvolvo soluções tecnológicas práticas em programação, desenvolvimento web, sistemas computacionais, redes, inteligência artificial e engenharia de computação.",
+    "navigation": "Navegação",
+    "contact": "Contato",
+    "contactText": "Interessado em trabalharmos juntos ou discutir uma oportunidade?",
+    "rights": "Todos os direitos reservados.",
+    "backToTop": "Voltar ao topo"
+  },
+
+  "common": {
+    "language": "Idioma"
+  }
+}

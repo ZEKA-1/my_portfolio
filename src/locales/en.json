@@ -1,0 +1,278 @@
+{
+  "navigation": {
+    "about": "About",
+    "skills": "Skills",
+    "projects": "Projects",
+    "education": "Education",
+    "experience": "Experience",
+    "certifications": "Certifications",
+    "contact": "Contact",
+    "downloadCV": "Download CV"
+  },
+
+  "hero": {
+    "availability": "Open to opportunities",
+    "hello": "Hello, I'm",
+    "title": "Computer Engineer",
+    "introduction": "I design and build modern digital solutions across software development, computer systems, networking, and computer architecture.",
+    "programming": "Programming",
+    "networks": "Computer Networks",
+    "architecture": "Computer Architecture",
+    "webBackend": "Web & Backend",
+    "projects": "View My Projects",
+    "downloadCV": "Download CV",
+    "currently": "Currently",
+    "building": "Building & Learning"
+  },
+
+  "about": {
+    "eyebrow": "About Me",
+    "title": "Engineering beyond just code.",
+    "paragraphOne": "I am a Computer Engineer with a strong interest in building practical technology solutions and understanding how computer systems work at different levels.",
+    "paragraphTwo": "My background combines programming, web and backend development, computer networks, computer architecture, databases, artificial intelligence, and hardware-oriented projects.",
+    "paragraphThree": "I enjoy learning by building and solving technical challenges. I am currently developing my knowledge of artificial intelligence and strengthening my foundations through practical learning and projects.",
+    "learning": "Learning",
+    "profileLabel": "Engineering Profile",
+    "profileTitle": "How I approach technology",
+
+    "areas": {
+      "programming": {
+        "title": "Programming",
+        "description": "Building strong foundations in programming, algorithms, problem solving, and software development."
+      },
+      "networks": {
+        "title": "Computer Networks",
+        "description": "Understanding network communication, protocols, connectivity, and modern computer networking concepts."
+      },
+      "architecture": {
+        "title": "Computer Architecture",
+        "description": "Exploring how processors, memory, hardware components, and computer systems work together."
+      },
+      "backend": {
+        "title": "Backend & Databases",
+        "description": "Developing APIs, server-side applications, database systems, and data-driven solutions."
+      },
+      "ai": {
+        "title": "Artificial Intelligence",
+        "description": "Currently developing my foundations in artificial intelligence, machine learning, AI integration, and data processing."
+      },
+      "cybersecurity": {
+        "title": "Cybersecurity",
+        "description": "Currently developing my foundations in system security, network security, and secure computing."
+      }
+    },
+
+    "highlights": {
+      "engineering": {
+        "title": "Engineering Mindset",
+        "description": "I understand the system first, then design practical, reliable, and maintainable solutions."
+      },
+      "systems": {
+        "title": "Systems Perspective",
+        "description": "I combine software, networking, architecture, AI, and hardware knowledge to understand technology as a complete system."
+      },
+      "growth": {
+        "title": "Continuous Growth",
+        "description": "I continuously strengthen my technical foundations while building practical engineering projects."
+      },
+      "security": {
+        "title": "Cybersecurity Learning",
+        "description": "I am currently developing my cybersecurity knowledge with a focus on systems, networks, and secure computing practices."
+      }
+    }
+  },
+
+  "skills": {
+    "eyebrow": "Skills",
+    "title": "Technical skills & engineering knowledge.",
+    "description": "A combination of programming, software development, computer engineering, artificial intelligence, systems, and technologies that I use and continue to develop.",
+    "learning": "Learning",
+
+    "categories": {
+      "programming": {
+        "title": "Programming Languages",
+        "description": "Languages I use for software development, problem solving, and technical projects."
+      },
+      "web": {
+        "title": "Web & Backend",
+        "description": "Technologies I use to build modern interfaces, backend services, and web applications."
+      },
+      "engineering": {
+        "title": "Computer Engineering",
+        "description": "Core areas related to computer systems, hardware, communication, and system design."
+      },
+      "databases": {
+        "title": "Databases & Development Tools",
+        "description": "Technologies and tools I use to manage data and support my development workflow."
+      },
+      "ai": {
+        "title": "Artificial Intelligence",
+        "description": "An area I am currently learning as I develop my foundations in intelligent systems, machine learning, and AI-powered applications."
+      },
+      "cybersecurity": {
+        "title": "Cybersecurity",
+        "description": "An area I am currently learning as I strengthen my understanding of secure computer systems and networks."
+      }
+    },
+
+    "items": {
+      "computerNetworks": "Computer Networks",
+      "computerArchitecture": "Computer Architecture",
+      "computerSystems": "Computer Systems",
+      "hardwareSoftware": "Hardware & Software Interaction",
+      "sensorIntegration": "Sensor Integration",
+      "pythonAI": "Python for AI",
+      "aiIntegration": "AI Integration",
+      "dataProcessing": "Data Processing",
+      "speechProcessing": "Speech Processing",
+      "machineLearning": "Machine Learning Fundamentals",
+      "securityFundamentals": "Security Fundamentals",
+      "networkSecurity": "Network Security Concepts",
+      "secureComputing": "Secure Computing Practices"
+    }
+  },
+
+  "projects": {
+    "eyebrow": "Projects",
+    "title": "Projects built to solve real problems.",
+    "description": "A selection of projects where I apply programming, computer engineering, artificial intelligence, backend development, embedded systems, and problem solving.",
+    "viewCode": "View Code",
+    "liveDemo": "Live Demo",
+
+    "items": {
+      "cleancaption": {
+        "category": "AI & Video Processing",
+        "description": "A video moderation application that automatically processes uploaded videos, transcribes speech, detects offensive language, censors inappropriate audio with a beep, and generates a cleaned video ready for download."
+      },
+      "smartGlove": {
+        "category": "Computer Engineering, IoT & AI",
+        "description": "A real-time sign language recognition system combining a smart glove equipped with flex sensors and an MPU6050 motion sensor, an ESP32-S3 microcontroller, WebSocket communication, a Python backend, and AI-based gesture recognition to translate hand movements into text and speech."
+      },
+      "workopia": {
+        "category": "PHP Full-Stack Web Application",
+        "description": "A database-driven job listing application developed with PHP using a custom application structure. It includes user authentication, sessions, routing, form validation, job listing management, PDO database operations, and complete CRUD functionality."
+      },
+      "cpuScheduler": {
+        "category": "C++ & Operating Systems",
+        "description": "A C++ computer engineering project focused on simulating CPU scheduling concepts and process execution. The project applies algorithmic thinking and operating system principles to demonstrate how CPU scheduling decisions affect process management."
+      }
+    }
+  },
+
+  "education": {
+    "eyebrow": "Education",
+    "title": "Academic background.",
+    "degree": "Bachelor of Science in Computer Engineering",
+    "institution": "Cyprus International University",
+    "location": "Nicosia, Cyprus",
+    "period": "Expected Graduation: 2027",
+    "academicFocus": "Academic Focus",
+    "description": "Currently pursuing a Bachelor of Science in Computer Engineering, with academic focus on programming, computer systems, computer networks, computer architecture, databases, artificial intelligence, embedded systems, and the interaction between hardware and software.",
+
+    "coursework": {
+      "programming": "Computer Programming",
+      "algorithms": "Data Structures & Algorithms",
+      "networks": "Computer Networks",
+      "architecture": "Computer Architecture",
+      "operatingSystems": "Operating Systems",
+      "databases": "Database Systems",
+      "ai": "Artificial Intelligence",
+      "embedded": "Embedded Systems"
+    }
+  },
+
+  "experience": {
+    "eyebrow": "Experience",
+    "title": "Practical engineering experience.",
+    "description": "Projects and technical experiences where I have applied my knowledge to real development and engineering challenges.",
+    "contributions": "Key Contributions",
+    "technologies": "Technologies",
+
+    "cleancaption": {
+      "role": "AI & Backend Development — CleanCaption",
+      "type": "Internship Project",
+      "description": "Worked on the development of an intelligent video processing application designed to generate subtitles automatically and censor inappropriate language in uploaded videos.",
+
+      "responsibilities": {
+        "one": "Integrated speech transcription into the video processing workflow.",
+        "two": "Implemented offensive-word detection and subtitle censorship.",
+        "three": "Worked with FFmpeg to process video and audio output.",
+        "four": "Developed and integrated backend functionality using FastAPI and Python.",
+        "five": "Connected frontend video-processing flows with backend API endpoints.",
+        "six": "Tested and improved the processing workflow from video upload to final downloadable output."
+      }
+    },
+
+    "smartGlove": {
+      "role": "Smart Glove Sign Language Translator",
+      "type": "Computer Engineering Capstone Project",
+      "description": "Contributed to the development of a smart glove system designed to recognize and translate sign language gestures using sensor data, embedded hardware, real-time communication, and AI-based processing.",
+
+      "responsibilities": {
+        "one": "Worked with the ESP32-S3 microcontroller for real-time sensor data acquisition.",
+        "two": "Integrated five flex sensors and an MPU6050 motion sensor for hand and gesture measurements.",
+        "three": "Handled sensor data filtering, normalization, and preparation for processing.",
+        "four": "Prepared structured and labeled sensor data for model training and evaluation.",
+        "five": "Implemented WebSocket communication between the ESP32-S3 and the Python backend.",
+        "six": "Contributed to the integration between embedded hardware, backend processing, and the web application.",
+        "seven": "Collaborated with a multidisciplinary team across hardware, AI, backend, and frontend development."
+      }
+    }
+  },
+
+  "certifications": {
+    "eyebrow": "Certifications",
+    "title": "Certifications & continuous learning.",
+    "description": "A selection of certifications and structured training supporting my continuous development as a Computer Engineer.",
+    "viewAll": "View All Certificates",
+    "all": "All Certifications",
+    "count": "{{count}} certifications and courses",
+    "preview": "Certificate preview",
+    "viewCertificate": "View Certificate",
+    "completed": "Completed",
+    "inProgress": "In Progress",
+    "close": "Close certifications",
+
+    "categories": {
+      "computerEngineering": "Computer Engineering",
+      "programming": "Programming",
+      "webDevelopment": "Web Development",
+      "ai": "Artificial Intelligence",
+      "cybersecurity": "Cybersecurity"
+    }
+  },
+
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Let's connect.",
+    "description": "Whether you have an opportunity, a project, a technical collaboration, or simply want to connect, feel free to reach out.",
+    "email": "Email",
+    "github": "GitHub",
+    "linkedin": "LinkedIn",
+    "connectLinkedin": "Connect with me",
+    "availabilityTitle": "Open to opportunities",
+    "availability": "Open to internships, collaborations, graduate opportunities, and engineering projects.",
+    "formTitle": "Send me a message",
+    "formDescription": "Fill in the form and your email application will open with the message prepared for you.",
+    "name": "Name",
+    "namePlaceholder": "Your name",
+    "emailPlaceholder": "your@email.com",
+    "message": "Message",
+    "messagePlaceholder": "Tell me about your project or opportunity...",
+    "send": "Send Message",
+    "emailSubject": "Portfolio contact from {{name}}"
+  },
+
+  "footer": {
+    "description": "Building practical technology solutions across programming, web development, computer systems, networking, artificial intelligence, and computer engineering.",
+    "navigation": "Navigation",
+    "contact": "Contact",
+    "contactText": "Interested in working together or discussing an opportunity?",
+    "rights": "All rights reserved.",
+    "backToTop": "Back to top"
+  },
+
+  "common": {
+    "language": "Language"
+  }
+}
